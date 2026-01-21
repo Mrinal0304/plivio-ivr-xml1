@@ -1,0 +1,20 @@
+<Response>
+    <GetDigits timeout="10" numDigits="1">
+        <Speak>
+            Press 1 to hear a message.
+            Press 2 to talk to an associate.
+        </Speak>
+    </GetDigits>
+
+    <If condition="'${Digits}' == '1'">
+        <Play>
+            https://<your-username>.github.io/ivr-audio/audio/english-message.mp3
+        </Play>
+    </If>
+
+    <If condition="'${Digits}' == '2'">
+        <Dial>+14150000000</Dial>
+    </If>
+
+    <Speak>Goodbye.</Speak>
+</Response>

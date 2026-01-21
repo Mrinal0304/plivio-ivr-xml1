@@ -1,0 +1,10 @@
+<Response>
+    <GetDigits action="route-language.xml" method="GET" timeout="10" numDigits="1">
+        <Speak>
+            Press 1 for English.
+            Press 2 for Spanish.
+        </Speak>
+    </GetDigits>
+
+    <Redirect>language.xml</Redirect>
+</Response>

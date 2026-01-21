@@ -1,0 +1,12 @@
+<Response>
+    <If condition="'${Digits}' == '1'">
+        <Redirect>english.xml</Redirect>
+    </If>
+
+    <If condition="'${Digits}' == '2'">
+        <Redirect>spanish.xml</Redirect>
+    </If>
+
+    <Speak>Invalid input.</Speak>
+    <Redirect>language.xml</Redirect>
+</Response>
